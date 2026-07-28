@@ -1,4 +1,3 @@
-import '../models/diagnosis_result.dart';
 class DiagnosisResult {
   final int score;
   final String level;
